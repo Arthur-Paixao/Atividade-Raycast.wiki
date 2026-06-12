@@ -1,5 +1,9 @@
 ## Descrição da Cena
 A cena é simples, um local fechado, feita de paredes, chão e teto de metal enferrujados (planos), com uma máquina que faz os produtos, que são prefabes instanciados dentro da máquina, e saem pela esteira. Esteira essa, que leva eles para fora da máquina. Do outro lado da fábrica, tem uma caixa, onde o jogador deve soltar o produto, nessa caixa, o produto é avaliado, em cima da caixa, tem um telão, que mostra o valor do produto e sua qualidade.
+<img width="700" height="394" alt="WhatsApp Image 2026-06-11 at 23 45 38" src="https://github.com/user-attachments/assets/6099f05f-22b5-4107-8132-72fb6033e365" />
+
+
+
 
 ## Conceito dos Raycasts usados
 Os raycasts foram usados de três maneiras diferentes no projeto.
