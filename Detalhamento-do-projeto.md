@@ -12,7 +12,7 @@ A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde
 
 E então vem o terceiro raycast, que foi utilizado para teleportar os produtos direto para a caixa.
 
-## Referêndias das Imagens Usadas
+## Referências dos Assets Usados
 - [Texturas](#texturas)
   - [Ferro Enferrujado](https://www.magnific.com/es/fotos-premium/textura-metal-viejo-primer-plano-oxido-corrosion-fotofono_29204980.htm)
   - [Ferro Enferrujado 2](https://pixabay.com/pt/photos/ferrugem-textura-metal-4669828/)
