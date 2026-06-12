@@ -6,23 +6,11 @@ Os raycasts foram usados de três maneiras diferentes no projeto. Primeiro, foi 
 
 <img width="607" height="101" alt="Função1" src="https://github.com/user-attachments/assets/326ced79-782e-4448-bde2-c76a49518144" />
 
-
 A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde um ray do centro da tela, detecta os produtos no chão, e assim permite que eles sejam pegos pelo jogador.
 
-
-
-
-
+<img width="579" height="394" alt="Função2" src="https://github.com/user-attachments/assets/82ffed1e-7463-4ac4-99c9-5cb3a4de4101" />
 
 E então vem o terceiro raycast, que foi utilizado para teleportar os produtos direto para a caixa.
-
-
-
-
-
-
-
-
 
 ## Referêndias das Imagens Usadas
 - [Texturas](#texturas)
