@@ -23,6 +23,8 @@ E então vem o terceiro raycast, que foi utilizado para destruir os produtos.
 
 <img width="393" height="99" alt="WhatsApp Image 2026-06-11 at 23 34 28" src="https://github.com/user-attachments/assets/96b6b610-e5de-492f-a5fd-ebc279ea306f" />
 
+### 4. Instanciando Prefabs
+Aqui foram instanciandos os prefabs, produtos que saem da tuneladora
 <img width="595" height="370" alt="WhatsApp Image 2026-06-11 at 23 35 29" src="https://github.com/user-attachments/assets/383a6cc5-b779-45cb-a796-05d35e0de53d" />
 
 
