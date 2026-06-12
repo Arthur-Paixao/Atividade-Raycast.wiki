@@ -23,4 +23,3 @@ No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de St
   - [3. Sistema da Recebedora - BoxCast](#3-sistema-da-recebedora--boxcast-detecção-volumétrica)
 - [Referências dos Assets Usados](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#refer%C3%AAncias-dos-assets-usados)
 
-
