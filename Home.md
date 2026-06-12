@@ -18,8 +18,8 @@ No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de St
 - [Descrição do Projeto](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki#descri%C3%A7%C3%A3o-do-projeto)
 - [Descrição da Cena](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#descri%C3%A7%C3%A3o-da-cena)
 - [Conceito dos Raycasts usados](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#conceito-dos-raycasts-usados)
-  - [1. PlayerController - Detecção de Chão](#1-playercontroller--detecção-de-chão-raycast-simples-para-baixo)
-  - [2. Sistema de Pegar Itens](#2-sistema-de-pegar-itens--raycast-da-mira-centro-da-tela)
-  - [3. Sistema da Recebedora - BoxCast](#3-sistema-da-recebedora--boxcast-detecção-volumétrica)
+  - [1. PlayerController - Detecção de Chão](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#1-playercontroller---detec%C3%A7%C3%A3o-de-ch%C3%A3o)
+  - [2. Sistema de Pegar Itens](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#2-sistema-de-pegar-itens)
+  - [3. Sistema da Recebedora - BoxCast](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#3-sistema-da-recebedora)
 - [Referências dos Assets Usados](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#refer%C3%AAncias-dos-assets-usados)
 
