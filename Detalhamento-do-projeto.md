@@ -3,7 +3,7 @@ A cena é simples, um local fechado, feita de paredes, chão e teto de metal enf
 
 ## Conceito dos Raycasts usados
 Os raycasts foram usados de três maneiras diferentes no projeto. Primeiro, foi utilizado primeiro no playercontrller, onde foi usado para detectar se o jogador estava de fato no chão, permitindo que o jogo saiba quando o personagem pode ou não pular.
-![alt](file:///C:/Users/User/Downloads/WhatsApp%20Image%202026-06-11%20at%2021.51.54.jpeg)
+![Função1](file:///C:/Users/User/Downloads/WhatsApp%20Image%202026-06-11%20at%2021.51.54.jpeg)
 
 
 A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde um ray do centro da tela, detecta os produtos no chão, e assim permite que eles sejam pegos pelo jogador.
