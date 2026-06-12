@@ -16,11 +16,11 @@ No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de St
 
 - [Introdução]()
 - [Descrição do Projeto]()
-- [Descrição da Cena]()
-- [Conceito dos Raycasts usados]()
+- [Descrição da Cena](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#descri%C3%A7%C3%A3o-da-cena)
+- [Conceito dos Raycasts usados](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#conceito-dos-raycasts-usados)
   - [1. PlayerController - Detecção de Chão](#1-playercontroller--detecção-de-chão-raycast-simples-para-baixo)
   - [2. Sistema de Pegar Itens](#2-sistema-de-pegar-itens--raycast-da-mira-centro-da-tela)
   - [3. Sistema da Recebedora - BoxCast](#3-sistema-da-recebedora--boxcast-detecção-volumétrica)
-- [Referências dos Assets Usados]()
+- [Referências dos Assets Usados](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki/Detalhamento-do-projeto#refer%C3%AAncias-dos-assets-usados)
 
 
