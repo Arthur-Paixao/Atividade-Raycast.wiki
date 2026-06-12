@@ -14,7 +14,14 @@ A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde
 <img width="579" height="394" alt="Função2" src="https://github.com/user-attachments/assets/82ffed1e-7463-4ac4-99c9-5cb3a4de4101" />
 
 ### 3. Sistema da Recebedora
-E então vem o terceiro raycast, que foi utilizado para teleportar os produtos direto para a caixa.
+E então vem o terceiro raycast, que foi utilizado para destruir os produtos.
+<img width="609" height="257" alt="WhatsApp Image 2026-06-11 at 23 33 53" src="https://github.com/user-attachments/assets/72f231d9-ce92-4165-b06d-9f63e8206a07" />
+
+<img width="393" height="99" alt="WhatsApp Image 2026-06-11 at 23 34 28" src="https://github.com/user-attachments/assets/96b6b610-e5de-492f-a5fd-ebc279ea306f" />
+
+<img width="595" height="370" alt="WhatsApp Image 2026-06-11 at 23 35 29" src="https://github.com/user-attachments/assets/383a6cc5-b779-45cb-a796-05d35e0de53d" />
+
+
 
 ## Referências dos Assets Usados
 - [Texturas](#texturas)
