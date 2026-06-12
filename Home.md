@@ -12,3 +12,16 @@ O projeto foi criado para demonstrar o que nós conseguimos absorver das aulas d
 ## Descrição do Projeto
 No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de Steelmountain, uma empresa que fabrica produtos em suas indústrias. Você trabalha na indústria para pagar uma dívida que você possui por ter batido no carro do dono da fábrica e não ter dinheiro para pagar pois estava desempregado. Por conta da sua jogabilidade fácil e dos seus gráficos simples, ele lembra bastante um Tycoon da plataforma Roblox. Que foi uma das inspirações no desenvolvimento.    
 
+📑 Sumário
+
+- [Introdução]
+- [Descrição do Projeto]
+- [Assets e Estrutura](#assets-e-estrutura)
+- [Os Três Raycasts (Conceitos Aplicados)](#os-três-raycasts-conceitos-aplicados)
+  - [1. PlayerController - Detecção de Chão](#1-playercontroller--detecção-de-chão-raycast-simples-para-baixo)
+  - [2. Sistema de Pegar Itens](#2-sistema-de-pegar-itens--raycast-da-mira-centro-da-tela)
+  - [3. Sistema da Recebedora - BoxCast](#3-sistema-da-recebedora--boxcast-detecção-volumétrica)
+- [Mecânicas e Fluxo](#mecânicas-e-fluxo-de-jogo)
+- [Como Executar](#como-executar)
+
+
