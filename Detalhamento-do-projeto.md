@@ -2,7 +2,26 @@
 A cena é simples, um local fechado, feita de paredes, chão e teto de metal enferrujados (planos), com uma máquina que faz os produtos, que são prefabes instanciados dentro da máquina, e saem pela esteira. Esteira essa, que leva eles para fora da máquina. Do outro lado da fábrica, tem uma caixa, onde o jogador deve soltar o produto, nessa caixa, o produto é avaliado, em cima da caixa, tem um telão, que mostra o valor do produto e sua qualidade.
 
 ## Conceito dos Raycasts usados
-Os raycasts foram usados de três maneiras diferentes no projeto. Primeiro, foi utilizado primeiro no playercontrller, onde foi usado para detectar se o jogador estava de fato no chão, permitindo que o jogo saiba quando o personagem pode ou não pular. A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde um ray do centro da tela, detecta os produtos no chão, e assim permite que eles sejam pegos pelo jogador. E então vem o terceiro raycast, que foi utilizado para teleportar os produtos direto para a caixa.
+Os raycasts foram usados de três maneiras diferentes no projeto. Primeiro, foi utilizado primeiro no playercontrller, onde foi usado para detectar se o jogador estava de fato no chão, permitindo que o jogo saiba quando o personagem pode ou não pular.
+![alt](file:///C:/Users/User/Downloads/WhatsApp%20Image%202026-06-11%20at%2021.51.54.jpeg)
+
+
+A segunda forma que o raycast foi usado, foi para o sistema de pegar itens, onde um ray do centro da tela, detecta os produtos no chão, e assim permite que eles sejam pegos pelo jogador.
+
+
+
+
+
+
+E então vem o terceiro raycast, que foi utilizado para teleportar os produtos direto para a caixa.
+
+
+
+
+
+
+
+
 
 ## Referêndias das Imagens Usadas
 - [Texturas](#texturas)
