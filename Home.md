@@ -6,7 +6,7 @@ O projeto foi criado pelos alunos Arthur Paixão Serafim e Rihan de Jesus, aluno
 ## Descrição do Projeto
 No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de Steelmountain, uma empresa que fabrica produtos em suas indústrias. Você trabalha na indústria para pagar uma dívida que você possui por ter batido no carro do dono da fábrica e não ter dinheiro para pagar pois estava desempregado. Por conta da sua jogabilidade fácil e dos seus gráficos simples, ele lembra bastante um Tycoon da plataforma Roblox. Que foi uma das inspirações no desenvolvimento.    
 
-## Sumário de links
+## Referêndias das Imagens Usadas
 - [Texturas](#texturas)
   - [Ferro Enferrujado](https://www.magnific.com/es/fotos-premium/textura-metal-viejo-primer-plano-oxido-corrosion-fotofono_29204980.htm)
   - [Ferro Enferrujado 2](https://pixabay.com/pt/photos/ferrugem-textura-metal-4669828/)
