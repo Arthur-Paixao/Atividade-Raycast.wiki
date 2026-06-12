@@ -2,7 +2,6 @@ Welcome to the Atividade-Raycast wiki!
 
 ## Criadores do Projeto
 • Arthur Paixão Serafim
-
 • Rihan de Jesus
 
 ## Introdução
