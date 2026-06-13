@@ -26,6 +26,6 @@ O projeto foi criado para demonstrar o que nós conseguimos absorver das aulas d
 No jogo Tunelada Sinistra, você é um empregado, que trabalha na fábrica de Steelmountain, uma empresa que fabrica produtos em suas indústrias. Você trabalha na indústria para pagar uma dívida que você possui por ter batido no carro do dono da fábrica e não ter dinheiro para pagar pois estava desempregado. Por conta da sua jogabilidade fácil e dos seus gráficos simples, ele lembra bastante um Tycoon da plataforma Roblox. Que foi uma das inspirações no desenvolvimento.    
 
 ## Link do Repositório do jogo
-https://github.com/Arthur-Paixao/Jogo-Raycast
+https://github.com/RihanJesus10/STEELMOUNTAIN/tree/main
 
 
