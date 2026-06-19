@@ -9,7 +9,7 @@ Welcome to the Atividade-Raycast wiki!
 O projeto foi criado para demonstrar o que nós conseguimos absorver das aulas dadas pela professora Aline F. Brito, sobre o uso das diferentes maneiras de interação baseadas no raycast. Para composição de menção dos alunos da Etec Prof. Basilides de Godoy, alunos do 3° ano em Programação de Jogos Digitais.
 
 
-Sumário
+## Sumário
 - [Criadores do Projeto](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki#criadores-do-projeto)
 - [Introdução](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki#introdu%C3%A7%C3%A3o)
 - [Link do Repositório do jogo](https://github.com/Arthur-Paixao/Atividade-Raycast/wiki#link-do-reposit%C3%B3rio-do-jogo)
